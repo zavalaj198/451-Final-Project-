@@ -1,0 +1,101 @@
+headline,industry,label,subset,note,finbert,p_positive,p_neutral,p_negative,mood_score,keyword,finbert_correct,keyword_correct
+Chip sales go up,Semiconductors,positive,sample_dashboard,,positive,0.846,0.084,0.071,0.775,positive,True,True
+Chip sales go down,Semiconductors,negative,sample_dashboard,,negative,0.048,0.027,0.926,-0.878,negative,True,True
+Company releases a new chip,Semiconductors,neutral,sample_dashboard,product news; could be read as mildly positive,neutral,0.031,0.937,0.032,-0.001,neutral,True,True
+Chip company loses money,Semiconductors,negative,sample_dashboard,,negative,0.018,0.082,0.9,-0.882,negative,True,True
+More people are buying chips,Semiconductors,positive,sample_dashboard,,neutral,0.199,0.777,0.025,0.174,positive,False,True
+Chip company cuts jobs,Semiconductors,negative,sample_dashboard,,negative,0.017,0.069,0.914,-0.898,negative,True,True
+Chip company makes more money,Semiconductors,positive,sample_dashboard,,neutral,0.092,0.885,0.023,0.069,positive,False,True
+Chip company opens a new factory,Semiconductors,positive,sample_dashboard,,neutral,0.168,0.812,0.021,0.147,neutral,False,False
+Chip company shares its yearly report,Semiconductors,neutral,sample_dashboard,,neutral,0.07,0.909,0.021,0.048,neutral,True,True
+Chip prices stay the same,Semiconductors,neutral,sample_dashboard,,neutral,0.111,0.844,0.045,0.066,neutral,True,True
+Oil company makes more money,Energy,positive,sample_dashboard,,neutral,0.083,0.883,0.034,0.049,positive,False,True
+Oil company loses money,Energy,negative,sample_dashboard,,negative,0.02,0.08,0.9,-0.881,negative,True,True
+Gas prices go up,Energy,neutral,sample_dashboard,"ambiguous: good for producers, bad for consumers",positive,0.562,0.37,0.068,0.494,positive,False,False
+Gas prices go down,Energy,neutral,sample_dashboard,"ambiguous: bad for producers, good for consumers",negative,0.099,0.305,0.596,-0.498,negative,False,False
+Solar company opens a new project,Energy,positive,sample_dashboard,,neutral,0.149,0.835,0.016,0.134,neutral,False,False
+Energy company cuts jobs,Energy,negative,sample_dashboard,,negative,0.018,0.082,0.9,-0.882,negative,True,True
+Energy company makes record profits,Energy,positive,sample_dashboard,,positive,0.755,0.209,0.036,0.719,positive,True,True
+Energy company reports lower sales,Energy,negative,sample_dashboard,,negative,0.059,0.044,0.897,-0.838,negative,True,True
+New wind farm opens,Energy,positive,sample_dashboard,,neutral,0.141,0.848,0.011,0.13,neutral,False,False
+Energy company shares its yearly report,Energy,neutral,sample_dashboard,,neutral,0.057,0.922,0.021,0.037,neutral,True,True
+Oil producer beats quarterly earnings estimates on higher output,Energy,positive,new,,positive,0.602,0.056,0.341,0.261,positive,True,True
+Utility raises dividend after record annual profit,Energy,positive,new,,positive,0.581,0.149,0.269,0.312,positive,True,True
+Solar developer wins contract to build 500-megawatt plant,Energy,positive,new,,positive,0.899,0.087,0.014,0.886,neutral,True,False
+Refiner's quarterly profit doubles as margins widen,Energy,positive,new,,positive,0.947,0.026,0.027,0.919,positive,True,True
+Wind turbine maker swings to profit ahead of schedule,Energy,positive,new,,positive,0.739,0.059,0.202,0.538,positive,True,True
+Natural gas producer raises full-year production forecast,Energy,positive,new,,negative,0.189,0.076,0.735,-0.547,neutral,False,False
+"Energy company cuts debt by $2 billion, improving its credit rating",Energy,positive,new,,positive,0.952,0.023,0.025,0.926,neutral,True,False
+Battery storage firm's revenue jumps 40% on strong demand,Energy,positive,new,,positive,0.948,0.026,0.026,0.921,positive,True,True
+Oilfield services company secures multi-year drilling contract,Energy,positive,new,,positive,0.945,0.038,0.017,0.928,neutral,True,False
+Oil company expands its share buyback program,Energy,positive,new,,positive,0.713,0.272,0.016,0.697,neutral,True,False
+Hydrogen startup lands major investment from utility,Energy,positive,new,,positive,0.687,0.305,0.008,0.679,neutral,True,False
+"Pipeline operator reports decline in operating costs, lifting margins",Energy,positive,context_pair,'decline' used positively,negative,0.019,0.009,0.972,-0.954,negative,False,False
+Lower drilling costs boost shale producer's quarterly profit,Energy,positive,context_pair,'lower' used positively,positive,0.946,0.022,0.032,0.914,neutral,True,False
+Oil producer misses earnings estimates as crude prices fall,Energy,negative,new,,negative,0.011,0.027,0.962,-0.951,negative,True,True
+Refinery outage forces company to cut fuel output,Energy,negative,new,,negative,0.01,0.031,0.959,-0.949,negative,True,True
+Solar panel maker lowers full-year sales guidance,Energy,negative,new,,negative,0.01,0.02,0.97,-0.96,negative,True,True
+Utility faces $500 million fine over wildfire damages,Energy,negative,new,,negative,0.015,0.043,0.942,-0.927,neutral,True,False
+Offshore wind project cancelled after costs soar,Energy,negative,new,,negative,0.016,0.045,0.939,-0.923,neutral,True,False
+"Natural gas prices slump, hurting producer profits",Energy,negative,new,,negative,0.012,0.017,0.971,-0.959,positive,True,False
+Oil company suspends dividend after quarterly loss,Energy,negative,new,,negative,0.013,0.111,0.876,-0.864,negative,True,True
+Credit agency downgrades power producer to junk status,Energy,negative,new,,negative,0.012,0.076,0.911,-0.899,negative,True,True
+Drilling company files for bankruptcy protection,Energy,negative,new,,negative,0.011,0.12,0.869,-0.858,neutral,True,False
+Oil spill halts pipeline operations,Energy,negative,new,,negative,0.013,0.113,0.874,-0.861,neutral,True,False
+Utility shares fall after regulators reject rate increase,Energy,negative,new,,negative,0.016,0.05,0.934,-0.918,neutral,True,False
+Energy firm reports decline in revenue as demand weakens,Energy,negative,context_pair,'decline' used negatively,negative,0.008,0.017,0.975,-0.967,negative,True,True
+Rising operating costs squeeze refiner's margins,Energy,negative,context_pair,'rising' used negatively,negative,0.014,0.019,0.967,-0.953,positive,True,False
+Oil company to hold annual shareholder meeting in May,Energy,neutral,new,,neutral,0.023,0.94,0.037,-0.013,neutral,True,True
+Utility appoints new chief financial officer,Energy,neutral,new,,neutral,0.053,0.895,0.051,0.002,neutral,True,True
+OPEC ministers to meet next week to discuss output policy,Energy,neutral,new,,neutral,0.045,0.892,0.064,-0.019,neutral,True,True
+Energy company to report fourth-quarter results on Thursday,Energy,neutral,new,,neutral,0.038,0.852,0.11,-0.072,neutral,True,True
+Solar firm relocates headquarters to Arizona,Energy,neutral,new,,neutral,0.14,0.831,0.029,0.111,neutral,True,True
+Pipeline operator names new board chair,Energy,neutral,new,,neutral,0.036,0.865,0.099,-0.062,neutral,True,True
+Government publishes weekly crude inventory data,Energy,neutral,new,,neutral,0.018,0.874,0.107,-0.089,neutral,True,True
+Energy company files annual report with regulators,Energy,neutral,new,,neutral,0.018,0.909,0.073,-0.055,neutral,True,True
+Wind developer begins environmental review for coastal project,Energy,neutral,new,,neutral,0.064,0.899,0.037,0.026,neutral,True,True
+Oil major lists new bonds on London exchange,Energy,neutral,new,,neutral,0.058,0.921,0.021,0.037,neutral,True,True
+Energy company announces date of investor day,Energy,neutral,new,,neutral,0.021,0.919,0.06,-0.039,neutral,True,True
+Utility to change its stock ticker symbol,Energy,neutral,new,,neutral,0.027,0.919,0.053,-0.026,neutral,True,True
+Oil producer confirms CEO will speak at industry conference,Energy,neutral,new,,neutral,0.049,0.929,0.022,0.026,neutral,True,True
+Solar company releases annual sustainability report,Energy,neutral,new,,neutral,0.033,0.939,0.028,0.005,neutral,True,True
+Chipmaker raises full-year revenue guidance on strong AI demand,Semiconductors,positive,new,,positive,0.865,0.031,0.104,0.761,positive,True,True
+Semiconductor firm reports record quarterly sales,Semiconductors,positive,new,,positive,0.876,0.068,0.055,0.821,positive,True,True
+"Memory chip prices rise, lifting producer earnings",Semiconductors,positive,new,,positive,0.809,0.035,0.156,0.652,positive,True,True
+Chip equipment maker's orders surge 30%,Semiconductors,positive,new,,positive,0.876,0.033,0.091,0.784,neutral,True,False
+Foundry wins large contract from smartphone maker,Semiconductors,positive,new,,positive,0.942,0.044,0.014,0.928,neutral,True,False
+Chip designer's profit beats analyst estimates,Semiconductors,positive,new,,positive,0.889,0.044,0.067,0.821,positive,True,True
+Semiconductor company announces $10 billion share buyback,Semiconductors,positive,new,,neutral,0.088,0.889,0.023,0.065,neutral,False,False
+Chipmaker receives government grant to build new plant,Semiconductors,positive,new,,positive,0.888,0.102,0.01,0.878,neutral,True,False
+Analog chip maker raises quarterly dividend,Semiconductors,positive,new,,negative,0.18,0.377,0.443,-0.264,neutral,False,False
+Chip startup's sales double year over year,Semiconductors,positive,new,,positive,0.934,0.04,0.026,0.909,neutral,True,False
+Chipmaker gains market share in PC processors,Semiconductors,positive,new,,positive,0.925,0.057,0.018,0.907,positive,True,True
+Decline in production costs boosts chipmaker's margins,Semiconductors,positive,context_pair,'decline' used positively,positive,0.939,0.019,0.042,0.897,negative,True,False
+Falling component costs lift chip designer's profit,Semiconductors,positive,context_pair,'falling' used positively,negative,0.136,0.022,0.842,-0.706,neutral,False,False
+Chipmaker cuts revenue forecast as PC demand slows,Semiconductors,negative,new,,negative,0.008,0.023,0.969,-0.961,negative,True,True
+Semiconductor firm reports first quarterly loss in a decade,Semiconductors,negative,new,,negative,0.007,0.029,0.963,-0.956,negative,True,True
+Memory chip prices fall for third straight quarter,Semiconductors,negative,new,,negative,0.01,0.022,0.968,-0.958,negative,True,True
+Export restrictions block chip sales to major market,Semiconductors,negative,new,,negative,0.016,0.308,0.676,-0.66,neutral,True,False
+Chip factory fire halts production,Semiconductors,negative,new,,negative,0.013,0.113,0.874,-0.86,neutral,True,False
+Chipmaker delays next-generation processor launch,Semiconductors,negative,new,,negative,0.01,0.051,0.939,-0.929,neutral,True,False
+Semiconductor company lays off 10% of workforce,Semiconductors,negative,new,,negative,0.007,0.031,0.962,-0.955,neutral,True,False
+Chip designer's shares plunge after weak guidance,Semiconductors,negative,new,,negative,0.01,0.026,0.964,-0.954,negative,True,True
+Chip supplier loses key customer contract,Semiconductors,negative,new,,negative,0.012,0.037,0.95,-0.938,negative,True,True
+Regulators fine chipmaker over antitrust violations,Semiconductors,negative,new,,negative,0.016,0.053,0.931,-0.915,neutral,True,False
+Inventory glut forces chipmaker to write down $1 billion,Semiconductors,negative,new,,negative,0.009,0.018,0.974,-0.965,negative,True,True
+Decline in revenue pushes chip equipment maker to a loss,Semiconductors,negative,context_pair,'decline' used negatively,negative,0.022,0.014,0.964,-0.942,negative,True,True
+Rising production costs squeeze chipmaker's margins,Semiconductors,negative,context_pair,'rising' used negatively,negative,0.015,0.019,0.967,-0.952,positive,True,False
+Chipmaker to report quarterly results next Tuesday,Semiconductors,neutral,new,,neutral,0.049,0.9,0.052,-0.003,neutral,True,True
+Semiconductor company names new chief technology officer,Semiconductors,neutral,new,,neutral,0.054,0.89,0.056,-0.003,neutral,True,True
+Chip industry group releases monthly sales data,Semiconductors,neutral,new,,neutral,0.021,0.881,0.099,-0.078,neutral,True,True
+Chipmaker to present at technology conference,Semiconductors,neutral,new,,neutral,0.079,0.908,0.013,0.065,neutral,True,True
+Foundry moves annual meeting to June,Semiconductors,neutral,new,,neutral,0.025,0.939,0.037,-0.012,neutral,True,True
+Chip designer files quarterly report with regulators,Semiconductors,neutral,new,,neutral,0.026,0.749,0.225,-0.199,neutral,True,True
+Semiconductor firm opens office in Singapore,Semiconductors,neutral,new,,neutral,0.066,0.916,0.018,0.048,neutral,True,True
+Chipmaker renames its graphics division,Semiconductors,neutral,new,,neutral,0.07,0.881,0.049,0.021,neutral,True,True
+Chip company joins industry standards group,Semiconductors,neutral,new,,neutral,0.068,0.91,0.022,0.046,neutral,True,True
+Semiconductor executives to testify before Congress next week,Semiconductors,neutral,new,,neutral,0.028,0.937,0.034,-0.006,neutral,True,True
+Chipmaker announces date for investor day,Semiconductors,neutral,new,,neutral,0.036,0.908,0.056,-0.02,neutral,True,True
+Chip startup hires former executive as adviser,Semiconductors,neutral,new,,neutral,0.057,0.897,0.046,0.012,neutral,True,True
+Memory maker confirms schedule for earnings call,Semiconductors,neutral,new,,neutral,0.062,0.622,0.317,-0.255,neutral,True,True
+Chip equipment firm updates its logo and branding,Semiconductors,neutral,new,,neutral,0.16,0.814,0.026,0.134,neutral,True,True

@@ -1,0 +1,14 @@
+headline,industry,label,subset,note,finbert,p_positive,p_neutral,p_negative,mood_score,keyword,finbert_correct,keyword_correct
+More people are buying chips,Semiconductors,positive,sample_dashboard,,neutral,0.199,0.777,0.025,0.174,positive,False,True
+Chip company makes more money,Semiconductors,positive,sample_dashboard,,neutral,0.092,0.885,0.023,0.069,positive,False,True
+Chip company opens a new factory,Semiconductors,positive,sample_dashboard,,neutral,0.168,0.812,0.021,0.147,neutral,False,False
+Oil company makes more money,Energy,positive,sample_dashboard,,neutral,0.083,0.883,0.034,0.049,positive,False,True
+Gas prices go up,Energy,neutral,sample_dashboard,"ambiguous: good for producers, bad for consumers",positive,0.562,0.37,0.068,0.494,positive,False,False
+Gas prices go down,Energy,neutral,sample_dashboard,"ambiguous: bad for producers, good for consumers",negative,0.099,0.305,0.596,-0.498,negative,False,False
+Solar company opens a new project,Energy,positive,sample_dashboard,,neutral,0.149,0.835,0.016,0.134,neutral,False,False
+New wind farm opens,Energy,positive,sample_dashboard,,neutral,0.141,0.848,0.011,0.13,neutral,False,False
+Natural gas producer raises full-year production forecast,Energy,positive,new,,negative,0.189,0.076,0.735,-0.547,neutral,False,False
+"Pipeline operator reports decline in operating costs, lifting margins",Energy,positive,context_pair,'decline' used positively,negative,0.019,0.009,0.972,-0.954,negative,False,False
+Semiconductor company announces $10 billion share buyback,Semiconductors,positive,new,,neutral,0.088,0.889,0.023,0.065,neutral,False,False
+Analog chip maker raises quarterly dividend,Semiconductors,positive,new,,negative,0.18,0.377,0.443,-0.264,neutral,False,False
+Falling component costs lift chip designer's profit,Semiconductors,positive,context_pair,'falling' used positively,negative,0.136,0.022,0.842,-0.706,neutral,False,False

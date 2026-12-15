@@ -1,0 +1,7 @@
+,,precision,recall,f1,support
+FinBERT,positive,0.958,0.676,0.793,34.0
+FinBERT,neutral,0.821,0.941,0.877,34.0
+FinBERT,negative,0.865,1.0,0.928,32.0
+Keyword baseline,positive,0.789,0.441,0.566,34.0
+Keyword baseline,neutral,0.542,0.941,0.688,34.0
+Keyword baseline,negative,0.864,0.594,0.704,32.0

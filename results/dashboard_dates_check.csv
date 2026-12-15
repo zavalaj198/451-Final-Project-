@@ -1,0 +1,9 @@
+industry,date,headlines,dashboard_mood,human_avg,dashboard_label,human_label,match
+Energy,2026-11-17,2,-0.42,0.0,negative,neutral,False
+Energy,2026-11-18,2,-0.0,0.0,neutral,neutral,True
+Energy,2026-11-19,2,-0.37,0.0,negative,neutral,False
+Energy,2026-11-20,4,0.01,0.25,neutral,positive,False
+Semiconductors,2026-11-17,2,-0.05,0.0,negative,neutral,False
+Semiconductors,2026-11-18,2,-0.44,-0.5,negative,negative,True
+Semiconductors,2026-11-19,2,-0.36,0.0,negative,neutral,False
+Semiconductors,2026-11-20,4,0.08,0.5,positive,positive,True
