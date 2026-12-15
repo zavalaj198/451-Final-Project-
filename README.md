@@ -143,6 +143,40 @@ FinBERT provides the underlying sentiment classification. The team's own work is
 - The Streamlit dashboard: filtering, layout, styling, and the Plotly chart
 - The optional NewsAPI live-news integration
 
+## Phase 3: Performance evaluation
+
+`evaluate.py` measures how well the dashboard's AI works. It uses the **same model and scoring as the app** (`sentiment.py`: `ProsusAI/finbert`, mood score = P(positive) − P(negative)) and compares it with a simple keyword baseline, the rule-based approach described in our Phase 1 report.
+
+**Test set:** `data/eval_headlines.csv` contains 100 headlines labeled by the team as positive, neutral, or negative (50 Energy, 50 Semiconductors):
+- 20 are the dashboard's sample headlines from `data/headlines.csv`
+- 72 are new, more realistic financial-news-style headlines (written for this test, not real articles)
+- 8 are "context pairs" where the same word changes meaning (for example, a *decline in costs* is good news, a *decline in revenue* is bad news)
+
+**Run it** from the repository root, with the same virtual environment as the app:
+
+```bash
+python -m pip install -r requirements.txt
+python evaluate.py
+```
+
+It takes about a minute on a laptop CPU and writes everything to `results/`:
+
+| File | What it shows |
+| --- | --- |
+| `RESULTS.md` | Written summary: accuracy, F1, per-class scores, errors, dashboard date check |
+| `1_model_comparison.png` | FinBERT vs. keyword baseline (accuracy and macro F1) |
+| `2_confusion_finbert.png`, `3_confusion_keyword.png` | Where each method gets confused |
+| `4_f1_by_class.png` | F1 for positive, neutral, and negative |
+| `5_context_test.png` | Results on the "same word, different meaning" headlines |
+| `6_threshold_sweep.png` | How the ±0.05 dashboard cutoff compares with other cutoffs |
+| `predictions.csv`, `finbert_errors.csv` | Every prediction and every FinBERT mistake |
+
+### Results
+
+(Paste the tables from `results/RESULTS.md` here after running.)
+
+**Limitations of this evaluation:** 100 headlines is a small test set, the headlines are illustrative rather than live articles, and the labels are the team's judgment. Results can change slightly with model or library versions.
+
 ## Known limitations and next steps
 
 - The 20 CSV headlines are **illustrative**, not verified articles from real publishers; results cannot establish real-world market sentiment.
