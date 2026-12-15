@@ -173,7 +173,26 @@ It takes about a minute on a laptop CPU and writes everything to `results/`:
 
 ### Results
 
-(Paste the tables from `results/RESULTS.md` here after running.)
+On 100 team-labeled headlines, FinBERT reached **87.0% accuracy (macro F1 0.87)**, compared with **66.0% (macro F1 0.65)** for the keyword baseline.
+
+| Method | Accuracy | Macro F1 |
+| --- | --- | --- |
+| FinBERT (ProsusAI/finbert) | 87.0% | 0.87 |
+| Keyword baseline | 66.0% | 0.65 |
+
+FinBERT per class:
+
+| Class | Precision | Recall | F1 | Headlines |
+| --- | --- | --- | --- | --- |
+| positive | 0.96 | 0.68 | 0.79 | 34 |
+| neutral | 0.82 | 0.94 | 0.88 | 34 |
+| negative | 0.86 | 1.00 | 0.93 | 32 |
+
+**Findings:**
+- FinBERT was more accurate in both industries (Energy 86% vs. 62% for the keyword baseline; Semiconductors 88% vs. 70%).
+- On the 8 "same word, different meaning" headlines, FinBERT was right on 6 and the keyword baseline on 2.
+- FinBERT's main weakness is caution: 7 of 34 positive headlines (for example, "Chip company makes more money") were labeled neutral. It never labeled a negative headline as positive.
+- The dashboard's ±0.05 neutral cutoff gives 82% accuracy on this set; a ±0.12 cutoff would give 88%, so calibrating it is planned future work.
 
 **Limitations of this evaluation:** 100 headlines is a small test set, the headlines are illustrative rather than live articles, and the labels are the team's judgment. Results can change slightly with model or library versions.
 
